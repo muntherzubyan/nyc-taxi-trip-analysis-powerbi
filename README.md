@@ -90,3 +90,5 @@ CALCULATE (
     DIVIDE ( SUM ( trips[tip_amount] ), SUM ( trips[fare_amount] ) ),
     payment_types[payment_name] = "Credit card"
 )
+```
+> *Note: This README was drafted and structured with the assistance of AI based on my Power BI dashboard, data model, and analysis.*
